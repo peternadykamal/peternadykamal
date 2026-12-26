@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peter Nady profile artwork</title>
+<style>
+  :root {
+    --paper: #f6efdf;
+    --paper-text: #343b53;
+    --ink: #182a94;
+    --ink-background: #2334a0;
+    --paper-rule: #c8c2d6;
+    --serif: 'Noto Serif Display', 'Liberation Serif', Georgia, serif;
+    --sans: 'Noto Sans', 'Liberation Sans', Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .component { display: none; }
+  .component:target { display: block; }
+  h1, h2, p { margin: 0; }
+
+  .masthead {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .masthead .copy {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 10px;
+    place-content: center start;
+    height: 100%;
+    padding: 0 28px 3px;
+  }
+  .masthead h1 { font: 760 61px/.97 var(--serif); letter-spacing: -.035em; }
+  .masthead p { color: var(--paper-text); font: 490 17px/1.4 var(--sans); }
+  .print {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 35%;
+    height: 100%;
+    border-left: 1px solid #e1d3b9;
+    object-fit: cover;
+    object-position: 8% center;
+  }
+  .masthead::after {
+    content: '';
+    background: var(--ink);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    width: 65%;
+  }
+
+  .project {
+    width: 100%;
+    height: calc(100vh - 6px);
+    position: relative;
+    padding: 14px 17px;
+    border: 1px solid var(--paper-rule);
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .project h2 { font: 730 28px/1.12 var(--serif); letter-spacing: -.025em; }
+  .project .summary {
+    max-width: 282px;
+    margin-top: 6px;
+    font: 470 14px/1.38 var(--sans);
+    color: var(--paper-text);
+  }
+  .project .source {
+    position: absolute;
+    left: 17px;
+    bottom: 10px;
+    font: 640 11px/1.2 var(--sans);
+  }
+  .project .mark {
+    position: absolute;
+    right: 14px;
+    bottom: 10px;
+    width: 56px;
+    height: 10px;
+    background: url('../assets/pn-letterpress.webp') 91% 49% / 244px auto;
+  }
+  .project.nixos {
+    background: var(--ink-background);
+    border-color: var(--ink-background);
+    color: var(--paper);
+  }
+  .project.nixos .summary { color: #e1e5ff; }
+  .project.nixos .mark { background: transparent; border-top: 1px solid #d1dbff; border-bottom: 4px solid #d1dbff; }
+
+  .essay {
+    width: 100%;
+    height: 100vh;
+    padding: 16px 17px 13px;
+    border: 1px solid var(--paper-rule);
+    border-left: 5px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .essay h2 { font: 730 25px/1.11 var(--serif); letter-spacing: -.02em; }
+  .essay p { margin-top: 6px; color: var(--paper-text); font: 470 14px/1.35 var(--sans); }
+  .essay .source { display: block; margin-top: 8px; font: 630 11px/1.2 var(--sans); }
+
+  @media (max-width: 450px) {
+    .masthead .copy { gap: 8px; padding: 0 14px 2px; }
+    .masthead h1 { font-size: 39px; }
+    .masthead p { font-size: 13px; max-width: 190px; }
+    .masthead::after { height: 4px; }
+  }
+</style>
+
+<header id="masthead" class="component masthead">
+  <img class="print" src="../assets/pn-letterpress.webp" alt="Ultramarine PN letterpress print">
+  <div class="copy">
+    <h1>Peter Nady</h1>
+    <p>Web, mobile, and developer tools.</p>
+  </div>
+</header>
+
+<article id="wrap-up" class="component project">
+  <h2>GitHub Wrap Up</h2>
+  <p class="summary">An agent skill for turning GitHub history into an offline year-in-review.</p>
+  <p class="source">GitHub</p>
+  <span class="mark" aria-hidden="true"></span>
+</article>
+
+<article id="nixos" class="component project nixos">
+  <h2>NixOS configuration</h2>
+  <p class="summary">The declarative setup behind my NixOS and Hyprland desktop.</p>
+  <p class="source">GitLab</p>
+  <span class="mark" aria-hidden="true"></span>
+</article>
+
+<article id="nix-essay" class="component essay">
+  <h2>Understanding Nix:<br>A Year in the Trenches</h2>
+  <p>Nix from the ground up, after a year of using NixOS.</p>
+  <span class="source">Notion</span>
+</article>
+</html>
