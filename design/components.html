@@ -14,7 +14,7 @@
   }
 
   * { box-sizing: border-box; }
-  body, h1, h2, p { margin: 0; }
+  body, h1, h2, p, dl, dd { margin: 0; }
   .component { display: none; }
   .component:target { display: block; }
 
@@ -36,37 +36,56 @@
   .masthead h1 { font: 760 58px/.98 var(--serif); letter-spacing: -.038em; }
   .masthead p { color: var(--body-ink); font: 520 17px/1.4 var(--sans); }
 
-  .project,
-  .essay {
-    position: relative;
+  .section-banner,
+  .skills {
     width: 100%;
+    height: 100vh;
     color: var(--ink);
     background: var(--paper);
     border: 1px solid var(--rule);
     overflow: hidden;
   }
-  .project { height: calc(100vh - 7px); }
-  .component-art { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .project .illustration { height: 159px; }
-  .project .copy { padding: 9px 14px 12px; border-top: 1px solid var(--rule); }
-  .project h2 { font: 745 27px/1.12 var(--serif); letter-spacing: -.028em; }
-  .summary { margin-top: 5px; color: var(--body-ink); font: 475 14px/1.34 var(--sans); }
-  .source { display: block; margin-top: 6px; font: 720 11px/1.2 var(--sans); }
+  .section-banner.component:target { display: grid; grid-template-columns: 1.2fr 1fr; }
+  .section-banner h2 {
+    align-self: center;
+    padding: 0 24px 3px;
+    font: 745 40px/1.07 var(--serif);
+    letter-spacing: -.035em;
+    white-space: nowrap;
+  }
+  .section-art, .skills-art {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    border-left: 1px solid var(--rule);
+    object-fit: cover;
+  }
 
-  .essay { height: 100vh; }
-  .essay.component:target { display: grid; grid-template-columns: 1.12fr 1fr; }
-  .essay .copy { display: grid; place-content: center start; padding: 14px 19px; }
-  .essay h2 { font: 745 29px/1.09 var(--serif); letter-spacing: -.02em; }
-  .essay .illustration { min-width: 0; border-left: 1px solid var(--rule); }
+  .skills.component:target { display: grid; grid-template-columns: 1fr 124px; }
+  .skills dl { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .skill {
+    display: grid;
+    align-content: start;
+    gap: 5px;
+    padding: 16px 13px;
+  }
+  .skill + .skill { border-left: 1px solid var(--rule); }
+  .skill dt { font: 725 20px/1.15 var(--serif); letter-spacing: -.025em; }
+  .skill dd { color: var(--body-ink); font: 490 12px/1.33 var(--sans); }
+  .skill .tools { color: var(--ink); font-weight: 700; }
 
   @media (max-width: 470px) {
     .masthead .copy { gap: 7px; padding: 0 13px 1px; }
     .masthead h1 { font-size: 36px; }
     .masthead p { font-size: 13px; max-width: 182px; }
-    .essay.component:target { grid-template-columns: 1fr; grid-template-rows: 111px 1fr; }
-    .essay .illustration { grid-row: 1; border-left: none; border-bottom: 1px solid var(--rule); }
-    .essay .copy { padding: 7px 14px 9px; }
-    .essay h2 { font-size: 24px; }
+    .skills.component:target { grid-template-columns: 1fr 88px; }
+    .skills dl { grid-template-columns: 1fr; }
+    .skill { gap: 3px; padding: 7px 11px; }
+    .skill + .skill { border-top: 1px solid var(--rule); border-left: 0; }
+    .skill dt { font-size: 19px; }
+    .skill dd { font-size: 12.5px; }
   }
 </style>
 
@@ -77,30 +96,34 @@
   </div>
 </header>
 
-<article id="wrap-up" class="component project">
-  <div class="illustration"><img class="component-art" src="art/wrap-up.webp" alt="Linocut accordion timeline"></div>
-  <div class="copy">
-    <h2>GitHub Wrap Up</h2>
-    <p class="summary">An agent skill for turning GitHub history into an offline year-in-review.</p>
-    <span class="source">GitHub</span>
-  </div>
-</article>
+<section id="skills" class="component skills" aria-label="What I build with">
+  <dl>
+    <div class="skill">
+      <dt>Backend &amp; tooling</dt>
+      <dd>APIs and developer automation</dd>
+      <dd class="tools">C#/.NET, Python</dd>
+    </div>
+    <div class="skill">
+      <dt>Web &amp; mobile</dt>
+      <dd>Web interfaces and mobile apps</dd>
+      <dd class="tools">React, TypeScript, Flutter/Dart</dd>
+    </div>
+    <div class="skill">
+      <dt>Systems</dt>
+      <dd>Containers and declarative setups</dd>
+      <dd class="tools">Docker, NixOS</dd>
+    </div>
+  </dl>
+  <img class="skills-art" src="art/nixos-config.webp" alt="">
+</section>
 
-<article id="nixos" class="component project">
-  <div class="illustration"><img class="component-art" src="art/nixos-config.webp" alt="Interlocking blue paper shapes forming a crystal"></div>
-  <div class="copy">
-    <h2>NixOS configuration</h2>
-    <p class="summary">The declarative setup behind my NixOS and Hyprland desktop.</p>
-    <span class="source">GitLab</span>
-  </div>
-</article>
+<section id="projects" class="component section-banner">
+  <h2>Selected projects</h2>
+  <img class="section-art" src="art/wrap-up.webp" alt="">
+</section>
 
-<article id="nix-essay" class="component essay">
-  <div class="copy">
-    <h2>Understanding Nix:<br>A Year in the Trenches</h2>
-    <p class="summary">Nix from the ground up, after a year of using NixOS.</p>
-    <span class="source">Notion</span>
-  </div>
-  <div class="illustration"><img class="component-art" src="art/nix-essay.webp" alt="Open book with layered pages in blue ink"></div>
-</article>
+<section id="writing" class="component section-banner">
+  <h2>Writing</h2>
+  <img class="section-art" src="art/nix-essay.webp" alt="">
+</section>
 </html>

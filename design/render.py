@@ -16,10 +16,10 @@ ARTWORK = (DESIGN / 'components.html').as_uri()
 FRAMES = (
     ('masthead', 'profile-masthead', 752, 170),
     ('masthead', 'profile-masthead-compact', 370, 128),
-    ('wrap-up', 'wrap-up', 370, 285),
-    ('nixos', 'nixos-config', 370, 285),
-    ('nix-essay', 'nix-essay', 752, 163),
-    ('nix-essay', 'nix-essay-compact', 370, 245),
+    ('skills', 'skills', 752, 115),
+    ('skills', 'skills-compact', 370, 240),
+    ('projects', 'projects-section', 752, 110),
+    ('writing', 'writing-section', 752, 110),
 )
 
 
