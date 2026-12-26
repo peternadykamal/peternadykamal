@@ -32,8 +32,6 @@
 - [What Happens in a Container Does Not Always Stay in the Container](https://www.linkedin.com/pulse/what-happens-container-does-always-stay-peter-nady-ias8e/)
 - [Do I have taste, or do I just want everyone to write code my way?](https://www.linkedin.com/pulse/do-i-have-taste-just-want-everyone-write-code-my-way-peter-nady-norle/)
 - [When a software system fails, who is responsible?](https://www.linkedin.com/pulse/when-software-system-fails-who-responsible-peter-nady-aor6e/)
-- [Understanding Nix: A Year in the Trenches](https://peternady.notion.site/Understanding-Nix-A-Year-in-the-Trenches-2fab14f5b35f8029911ad3d0b4609cea) (Notion)
+- [Understanding Nix: A Year in the Trenches](https://peternady.notion.site/Understanding-Nix-A-Year-in-the-Trenches-2fab14f5b35f8029911ad3d0b4609cea)
 
-## NixOS configuration
-
-[My NixOS configuration on GitLab](https://gitlab.com/peternadykamal/nixos-config) contains the declarative setup behind my NixOS and Hyprland desktop.
+<h2><a href="https://gitlab.com/peternadykamal/nixos-config"><img src="./assets/nixos-config.webp" width="370" alt="NixOS configuration on GitLab. The declarative setup behind my NixOS and Hyprland desktop."></a></h2>

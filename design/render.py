@@ -20,6 +20,7 @@ FRAMES = (
     ('skills', 'skills-compact', 370, 240),
     ('projects', 'projects-section', 752, 110),
     ('writing', 'writing-section', 752, 110),
+    ('nixos', 'nixos-config', 370, 285),
 )
 
 
