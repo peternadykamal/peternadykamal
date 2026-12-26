@@ -18,7 +18,12 @@ I work with **C#/.NET, Python, React, TypeScript, Flutter/Dart, and Docker**. [L
 ## Writing
 
 <p>
-  <a href="https://peternady.notion.site/Understanding-Nix-A-Year-in-the-Trenches-2fab14f5b35f8029911ad3d0b4609cea"><img src="./assets/nix-essay.webp" width="370" alt="Understanding Nix: A Year in the Trenches, on Notion. Nix from the ground up, after a year of using NixOS."></a>
+  <a href="https://peternady.notion.site/Understanding-Nix-A-Year-in-the-Trenches-2fab14f5b35f8029911ad3d0b4609cea">
+    <picture>
+      <source media="(max-width: 540px)" srcset="./assets/nix-essay-compact.webp">
+      <img src="./assets/nix-essay.webp" width="752" alt="Understanding Nix: A Year in the Trenches, on Notion. Nix from the ground up, after a year of using NixOS.">
+    </picture>
+  </a>
 </p>
 
 ### LinkedIn articles

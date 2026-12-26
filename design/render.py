@@ -14,11 +14,12 @@ DESIGN = Path(__file__).resolve().parent
 ASSETS = DESIGN.parent / 'assets'
 ARTWORK = (DESIGN / 'components.html').as_uri()
 FRAMES = (
-    ('masthead', 'profile-masthead', 752, 174),
+    ('masthead', 'profile-masthead', 752, 170),
     ('masthead', 'profile-masthead-compact', 370, 128),
-    ('wrap-up', 'wrap-up', 370, 126),
-    ('nixos', 'nixos-config', 370, 126),
-    ('nix-essay', 'nix-essay', 370, 148),
+    ('wrap-up', 'wrap-up', 370, 285),
+    ('nixos', 'nixos-config', 370, 285),
+    ('nix-essay', 'nix-essay', 752, 163),
+    ('nix-essay', 'nix-essay-compact', 370, 245),
 )
 
 
