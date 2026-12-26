@@ -1,23 +1,28 @@
-<picture>
-  <source media="(max-width: 540px)" srcset="./assets/profile-header-compact.svg">
-  <img src="./assets/profile-header.svg" width="784" alt="Peter Nady. Software developer building web applications, mobile apps, and developer tools.">
-</picture>
+# Peter Nady
 
-[Connect on LinkedIn](https://www.linkedin.com/in/peter-nady-kamal)
+I build web and mobile apps and make tools for the work around them.
 
-## Core stack
+I currently work with **C#/.NET, Python, React, TypeScript, Flutter/Dart, and Docker**.
+
+[LinkedIn](https://www.linkedin.com/in/peter-nady-kamal)
+
+## Selected work
 
 <p>
-  <img src="./assets/core-stack.svg" width="358" alt="C# and .NET, Python, React, and TypeScript">
-  <img src="./assets/mobile-and-deployment.svg" width="200" alt="Flutter and Dart, and Docker">
+  <strong><a href="https://github.com/peternadykamal/paymob-store">Paymob Store</a></strong><br>
+  A React storefront with a product catalog, shopping cart, and Paymob checkout.
 </p>
 
-## Selected projects
+<p><img src="./assets/paymob-store-preview.webp" width="704" alt="Paymob Store preview showing its product catalog with headphones, a smartwatch, prices in EGP, and add-to-cart buttons."></p>
 
 <p>
-  <a href="https://github.com/peternadykamal/github-wrap-up"><img src="./assets/github-wrap-up.svg" width="246" alt="GitHub Wrap Up. Turns GitHub activity into a timeline and an offline year-in-review. Built with Python, React, and TypeScript."></a>
-  <a href="https://github.com/peternadykamal/paymob-store"><img src="./assets/paymob-store.svg" width="246" alt="Paymob Store. An e-commerce storefront with cart and Paymob checkout. Built with React, Vite, and Tailwind CSS."></a>
-  <a href="https://github.com/peternadykamal/code-blue"><img src="./assets/code-blue.svg" width="246" alt="Code Blue. A graduation project focused on mobile emergency assistance. Built with Flutter and Dart."></a>
+  <strong><a href="https://github.com/peternadykamal/github-wrap-up">GitHub Wrap Up</a></strong><br>
+  Turns GitHub activity into a browsable timeline and a year-in-review you can open offline.
+</p>
+
+<p>
+  <strong><a href="https://github.com/peternadykamal/code-blue">Code Blue</a></strong><br>
+  A Flutter graduation project focused on emergency assistance and caregiver support.
 </p>
 
 ## GitHub contributions
