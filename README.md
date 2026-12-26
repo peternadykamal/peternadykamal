@@ -25,4 +25,8 @@
   development community, along with technical blog posts and studies.
 </h2>
 
+## Contribution activity
+
+![GitHub contribution heatmap for peternadykamal (personal, green) and Peter-Nady (work, blue)](https://github-contribution-merger.apoorvdarshan.com/api/merge?users=peternadykamal,Peter-Nady&mode=overlay&colors=39d353,58a6ff&bg=dark)
+
 [![](https://visitcount.itsvg.in/api?id=peternadykamal&icon=0&color=12)](https://visitcount.itsvg.in)
