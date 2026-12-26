@@ -1,29 +1,18 @@
+<img src="./assets/pn-letterpress.webp" width="752" alt="PN initials printed in ultramarine ink on textured paper.">
+
 # Peter Nady
 
 I build web and mobile apps and make tools for the work around them.
 
-I currently work with **C#/.NET, Python, React, TypeScript, Flutter/Dart, and Docker**.
+I work with **C#/.NET, Python, React, TypeScript, Flutter/Dart, and Docker**.
 
 [LinkedIn](https://www.linkedin.com/in/peter-nady-kamal)
 
-## Selected work
+## Selected projects
 
-<p>
-  <strong><a href="https://github.com/peternadykamal/paymob-store">Paymob Store</a></strong><br>
-  A React storefront with a product catalog, shopping cart, and Paymob checkout.
-</p>
-
-<p><img src="./assets/paymob-store-preview.webp" width="704" alt="Paymob Store preview showing its product catalog with headphones, a smartwatch, prices in EGP, and add-to-cart buttons."></p>
-
-<p>
-  <strong><a href="https://github.com/peternadykamal/github-wrap-up">GitHub Wrap Up</a></strong><br>
-  Turns GitHub activity into a browsable timeline and a year-in-review you can open offline.
-</p>
-
-<p>
-  <strong><a href="https://github.com/peternadykamal/code-blue">Code Blue</a></strong><br>
-  A Flutter graduation project focused on emergency assistance and caregiver support.
-</p>
+- **FairMoney**
+- **[CodeBlue](https://github.com/peternadykamal/code-blue)** — Flutter app for emergency assistance, caregiver alerts, and bilingual first-aid guidance.
+- **[Saint Stephen School](https://github.com/peternadykamal/Saint-Stephen-School)** — Web application for a school that teaches hymns and church rituals to children.
 
 ## GitHub contributions
 
