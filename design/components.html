@@ -41,8 +41,8 @@
     width: 100%;
     height: 100vh;
     color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--rule);
+    /* Sample only the unprinted part of the masthead's paper. */
+    background: var(--paper) url('art/masthead.webp') left center / max(184%, 750px) auto no-repeat;
     overflow: hidden;
   }
   .section-banner.component:target { display: grid; grid-template-columns: 1.2fr 1fr; }
@@ -59,9 +59,9 @@
     height: 100%;
     min-width: 0;
     min-height: 0;
-    border-left: 1px solid var(--rule);
-    object-fit: cover;
+    object-fit: contain;
   }
+  .skills-art { padding: 8px 10px; }
 
   .skills.component:target { display: grid; grid-template-columns: 1fr 124px; }
   .skills dl { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
@@ -112,7 +112,7 @@
   </div>
 </header>
 
-<section id="skills" class="component skills" aria-label="What I build with">
+<section id="skills" class="component skills" aria-label="Skills">
   <dl>
     <div class="skill">
       <dt>Backend &amp; tooling</dt>
@@ -130,17 +130,17 @@
       <dd class="tools">Docker, NixOS</dd>
     </div>
   </dl>
-  <img class="skills-art" src="art/nixos-config.webp" alt="">
+  <img class="skills-art" src="art/skills-caliper.webp" alt="">
 </section>
 
 <section id="projects" class="component section-banner">
   <h2>Selected projects</h2>
-  <img class="section-art" src="art/projects-section.webp" alt="">
+  <img class="section-art" src="art/projects-ink.webp" alt="">
 </section>
 
 <section id="writing" class="component section-banner">
   <h2>Writing</h2>
-  <img class="section-art" src="art/writing-section.webp" alt="">
+  <img class="section-art" src="art/writing-ink.webp" alt="">
 </section>
 
 <article id="nixos" class="component nixos-card">

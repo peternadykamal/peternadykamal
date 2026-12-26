@@ -2,6 +2,18 @@
 
 The source artwork was produced with the built-in ImageGen tool. The masthead uses the original PN print as its reference. The HTML component renders add the readable type.
 
+## Selected Projects ink layer
+
+Isolate the printed artwork from this Selected Projects banner on a genuinely transparent alpha background. Keep the same three ultramarine construction shapes in the same positions, their continuous printed baseline, and the small orange registration mark. Retain rough letterpress ink edges and subtle transparent flecks, while removing the cream paper substrate throughout, including between and inside the shapes. Preserve the original wide 3:1 composition. No drop shadow, paper rectangles, white backing, extra shapes, words, or watermark. The result will be printed over a different existing paper texture.
+
+## Writing ink layer
+
+Isolate the printed dip-pen and its ink stroke from this Writing banner on a genuinely transparent alpha background. Preserve the same blue linocut nib entering from the right, the blue stroke it has just drawn, and the small orange ink drop. Keep rough ink edges and transparent flecks, but remove all beige paper, including the negative spaces in the nib. Keep a wide 3:1 composition, with the pen on the right edge and the line extending left. No shadows, white backing, paper rectangles, words, or watermark. The result will sit on an existing paper texture.
+
+## Skills illustration
+
+A single original spot illustration of a vernier caliper in rough ultramarine letterpress ink, with one small burnt-orange slider. The tool is in three-quarter overhead view, angled upward from lower left to upper right, with its open measuring jaws distinct and a few short graduation dashes without numerals. Bold silhouette that reads at about 100 pixels, authentic dry-ink texture, subtle open transparent speckles. Isolated ink only on a genuinely transparent alpha background, centered inside a square with a small even margin. No paper, shadows, checkerboard, frame, text, numbers, logo, or other objects.
+
 ## Masthead
 
 Edit the supplied ultramarine letterpress PN proof into a much wider, quiet masthead BACKGROUND for Peter Nady's profile. Preserve the exact PN silhouette and tactile blue ink of the existing identity, but move the mark to the far right, filling approximately the rightmost third. Keep the left 60% as uninterrupted uncoated, lightly textured warm off-white paper, empty and clear for real HTML text to be laid over it later. A single restrained dry-ink edge to the right of the mark can run off the page. Work in flat letterpress ink and paper, print shop proof, subtle material texture, no gradients, circuitry, grids, boxes, graphic cards, any added lettering, or mockup. Only the letters PN, strictly on the right. Landscape, aim for 3:1.

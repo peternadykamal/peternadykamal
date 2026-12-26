@@ -5,8 +5,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/peter-nady-kamal/)
 
-## What I build with
-
 <picture>
   <source media="(max-width: 620px)" srcset="./assets/skills-compact.webp">
   <img src="./assets/skills.webp" width="752" alt="Backend and tooling: APIs and developer automation with C#/.NET and Python. Web and mobile: interfaces and apps with React, TypeScript, and Flutter/Dart. Systems: containers and declarative setups with Docker and NixOS.">
