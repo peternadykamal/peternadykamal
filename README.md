@@ -1,23 +1,24 @@
-# Peter Nady
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/profile-header-compact.svg">
+  <img src="./assets/profile-header.svg" width="784" alt="Peter Nady. Software developer building web applications, mobile apps, and developer tools.">
+</picture>
 
-Software developer building web and mobile applications. I care about clean code and making software easier to maintain.
+[Connect on LinkedIn](https://www.linkedin.com/in/peter-nady-kamal)
 
-[LinkedIn](https://www.linkedin.com/in/peter-nady-kamal)
+## Core stack
+
+<p>
+  <img src="./assets/core-stack.svg" width="358" alt="C# and .NET, Python, React, and TypeScript">
+  <img src="./assets/mobile-and-deployment.svg" width="200" alt="Flutter and Dart, and Docker">
+</p>
 
 ## Selected projects
 
-- [Saint Stephen School](https://github.com/peternadykamal/Saint-Stephen-School) — Web application for a school that teaches hymns and church rituals to children.
-- [Code Blue](https://github.com/peternadykamal/code-blue) — Flutter graduation project exploring emergency response, caregiver support, and bilingual first-aid guidance.
-
-## Tech stack
-
-| Area | Technologies |
-| --- | --- |
-| Languages | C#, C++, Dart, Java, JavaScript, TypeScript, Python, Bash |
-| Web and mobile | HTML, CSS, React, Tailwind CSS, Bootstrap, Flutter |
-| Backend and data | Node.js, Express, Django, Flask, MySQL, SQL Server, MongoDB |
-| Cloud and deployment | AWS, Cloudflare, Docker, Firebase, Netlify, NGINX |
-| Other tools | Arduino, Figma, Notion, Postman |
+<p>
+  <a href="https://github.com/peternadykamal/github-wrap-up"><img src="./assets/github-wrap-up.svg" width="246" alt="GitHub Wrap Up. Turns GitHub activity into a timeline and an offline year-in-review. Built with Python, React, and TypeScript."></a>
+  <a href="https://github.com/peternadykamal/paymob-store"><img src="./assets/paymob-store.svg" width="246" alt="Paymob Store. An e-commerce storefront with cart and Paymob checkout. Built with React, Vite, and Tailwind CSS."></a>
+  <a href="https://github.com/peternadykamal/code-blue"><img src="./assets/code-blue.svg" width="246" alt="Code Blue. A graduation project focused on mobile emergency assistance. Built with Flutter and Dart."></a>
+</p>
 
 ## GitHub contributions
 
