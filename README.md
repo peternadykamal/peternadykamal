@@ -1,14 +1,16 @@
-<picture>
-  <source media="(max-width: 540px)" srcset="./assets/profile-masthead-compact.webp">
-  <img src="./assets/profile-masthead.webp" width="752" alt="Peter Nady. Web, mobile, and developer tools.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/profile-masthead-compact.webp">
+    <img src="./assets/profile-masthead.webp" width="752" alt="Peter Nady. Web, mobile, and developer tools.">
+  </picture>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/peter-nady-kamal/)
-
-<picture>
-  <source media="(max-width: 620px)" srcset="./assets/skills-compact.webp">
-  <img src="./assets/skills.webp" width="752" alt="Backend and tooling: APIs and developer automation with C#/.NET and Python. Web and mobile: interfaces and apps with React, TypeScript, and Flutter/Dart. Systems: containers and declarative setups with Docker and NixOS.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/skills-compact.webp">
+    <img src="./assets/skills.webp" width="752" alt="Backend and tooling: APIs and developer automation with C#/.NET and Python. Web and mobile: interfaces and apps with React, TypeScript, and Flutter/Dart. Systems: containers and declarative setups with Docker and NixOS.">
+  </picture>
+</p>
 
 <h2><img src="./assets/projects-section.webp" width="752" alt="Selected projects"></h2>
 

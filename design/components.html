@@ -96,12 +96,21 @@
     .masthead .copy { gap: 7px; padding: 0 13px 1px; }
     .masthead h1 { font-size: 36px; }
     .masthead p { font-size: 13px; max-width: 182px; }
-    .skills.component:target { grid-template-columns: 1fr 88px; }
-    .skills dl { grid-template-columns: 1fr; }
-    .skill { gap: 3px; padding: 7px 11px; }
+    .skills.component:target { display: block; position: relative; }
+    .skills dl { grid-template-columns: 1fr; height: 100%; }
+    .skill { align-content: center; gap: 3px; padding: 6px 14px; }
     .skill + .skill { border-top: 1px solid var(--rule); border-left: 0; }
-    .skill dt { font-size: 19px; }
-    .skill dd { font-size: 12.5px; }
+    .skill dt { font-size: 21px; }
+    .skill dd:not(.tools) { display: none; }
+    .skill .tools { font-size: 15px; }
+    .skills-art {
+      position: absolute;
+      width: 60px;
+      height: 49px;
+      top: 4px;
+      right: 10px;
+      padding: 0;
+    }
   }
 </style>
 

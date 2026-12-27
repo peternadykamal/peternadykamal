@@ -17,7 +17,7 @@ FRAMES = (
     ('masthead', 'profile-masthead', 752, 170),
     ('masthead', 'profile-masthead-compact', 370, 128),
     ('skills', 'skills', 752, 115),
-    ('skills', 'skills-compact', 370, 240),
+    ('skills', 'skills-compact', 370, 186),
     ('projects', 'projects-section', 752, 110),
     ('writing', 'writing-section', 752, 110),
     ('nixos', 'nixos-config', 370, 285),
