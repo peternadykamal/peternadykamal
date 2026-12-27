@@ -75,6 +75,7 @@
   .skill dt { font: 725 20px/1.15 var(--serif); letter-spacing: -.025em; }
   .skill dd { color: var(--body-ink); font: 490 12px/1.33 var(--sans); }
   .skill .tools { color: var(--ink); font-weight: 700; }
+  .mobile-skill-art { display: none; }
 
   .nixos-card {
     position: relative;
@@ -98,7 +99,7 @@
     .masthead p { font-size: 13px; max-width: 182px; }
     .skills.component:target { display: block; position: relative; }
     .skills dl { grid-template-columns: 1fr; height: 100%; }
-    .skill { align-content: center; gap: 3px; padding: 6px 14px; }
+    .skill { position: relative; align-content: center; gap: 3px; padding: 6px 74px 6px 14px; }
     .skill + .skill { border-top: 1px solid var(--rule); border-left: 0; }
     .skill dt { font-size: 21px; }
     .skill dd:not(.tools) { display: none; }
@@ -110,6 +111,15 @@
       top: 4px;
       right: 10px;
       padding: 0;
+    }
+    .mobile-skill-art {
+      display: block;
+      position: absolute;
+      width: 60px;
+      height: 56px;
+      top: 2px;
+      right: 10px;
+      object-fit: contain;
     }
   }
 </style>
@@ -131,12 +141,16 @@
     <div class="skill">
       <dt>Web &amp; mobile</dt>
       <dd>Web interfaces and mobile apps</dd>
-      <dd class="tools">React, TypeScript, Flutter/Dart</dd>
+      <dd class="tools">React, TypeScript, Flutter/Dart
+        <img class="mobile-skill-art" src="art/skills-web-mobile.webp" alt="">
+      </dd>
     </div>
     <div class="skill">
       <dt>Systems</dt>
       <dd>Containers and declarative setups</dd>
-      <dd class="tools">Docker, NixOS</dd>
+      <dd class="tools">Docker, NixOS
+        <img class="mobile-skill-art" src="art/skills-systems.webp" alt="">
+      </dd>
     </div>
   </dl>
   <img class="skills-art" src="art/skills-caliper.webp" alt="">

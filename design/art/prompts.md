@@ -2,6 +2,14 @@
 
 The source artwork was produced with the built-in ImageGen tool. The masthead uses the original PN print as its reference. The HTML component renders add the readable type.
 
+## Web & Mobile illustration
+
+Create a new isolated letterpress spot illustration for a Web & Mobile row, using the reference caliper only for its uneven ultramarine ink, burnt-orange accent, and handmade print texture. Draw a simple desktop browser window with an overlapping upright phone, slightly angled as a single compact silhouette. Use broad legible blue shapes, two or three cream-free negative spaces, and a tiny orange accent on the phone. It must read at 50 CSS pixels wide. Center it in a square, with a small clear margin. The backdrop and all negative space must be genuinely transparent alpha. No paper, shadows, words, logo, numerals, detailed UI, or caliper.
+
+## Systems illustration
+
+Create a new isolated letterpress spot illustration for a Systems row, using the reference caliper only for its uneven ultramarine ink, burnt-orange accent, and handmade print texture. Depict a compact stack of three blue server units from a slightly elevated three-quarter angle, with clear horizontal paper-free cutout slots and one tiny burnt-orange status light. Use bold simple geometry that reads at 50 CSS pixels wide. Center it in a square with a small clear margin. The backdrop and all cutouts must be genuinely transparent alpha. No paper, shadows, words, numerals, logo, boxes around the artwork, or caliper.
+
 ## Selected Projects ink layer
 
 Isolate the printed artwork from this Selected Projects banner on a genuinely transparent alpha background. Keep the same three ultramarine construction shapes in the same positions, their continuous printed baseline, and the small orange registration mark. Retain rough letterpress ink edges and subtle transparent flecks, while removing the cream paper substrate throughout, including between and inside the shapes. Preserve the original wide 3:1 composition. No drop shadow, paper rectangles, white backing, extra shapes, words, or watermark. The result will be printed over a different existing paper texture.
