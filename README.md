@@ -34,4 +34,4 @@
 - [When a software system fails, who is responsible?](https://www.linkedin.com/pulse/when-software-system-fails-who-responsible-peter-nady-aor6e/)
 - [Understanding Nix: A Year in the Trenches](https://peternady.notion.site/Understanding-Nix-A-Year-in-the-Trenches-2fab14f5b35f8029911ad3d0b4609cea)
 
-<h2><a href="https://gitlab.com/peternadykamal/nixos-config"><img src="./assets/nixos-config.webp" width="370" alt="NixOS configuration on GitLab. The declarative setup behind my NixOS and Hyprland desktop."></a></h2>
+<h2 align="center"><a href="https://gitlab.com/peternadykamal/nixos-config"><img src="./assets/nixos-config.webp" width="370" alt="NixOS configuration on GitLab. The declarative setup behind my NixOS and Hyprland desktop."></a></h2>
